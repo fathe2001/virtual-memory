@@ -1,0 +1,28 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+libVirtualMemory.a
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# CMake
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# Tar packaging output
+ex4.tar
+
+# Core dumps
+core
+*.core
